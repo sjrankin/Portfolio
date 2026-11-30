@@ -19,6 +19,7 @@ A collection of the code I've written from 2018 to the present. Most of it targe
 | [DeskImageFinder](https://github.com/sjrankin/DeskImageFinder) | macOS | Swift |
 | [SpectrumAnalyzer](https://github.com/sjrankin/SpectrumAnalyzer) | macOS, iOS | Swift |
 | [Solar System Simulator + LLM](https://github.com/sjrankin/SolarSystem) | macOS, iOS, Windows, Android | Godot |
+| [Portal](https://github.com/sjrankin/Portal) | macOS | Swift |
 
 ## Projects
 
