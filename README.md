@@ -118,3 +118,7 @@ Simulation of the Earth's solar system written in Godot. I used Claude for the c
 https://github.com/user-attachments/assets/75bf1530-23fd-40b9-bce0-9af427b39276
 
 [Link to Solar System Simulator repo](https://github.com/sjrankin/SolarSystem)
+
+### Portal (macOS)
+App that shows live views, videos, and still images in a series of windows. Each input is treated as a background for a given portal window at the physical location of the portal window itself. The source image/video/live view is not shown directly.
+
