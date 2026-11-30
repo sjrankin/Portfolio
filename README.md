@@ -123,6 +123,6 @@ https://github.com/user-attachments/assets/75bf1530-23fd-40b9-bce0-9af427b39276
 ### Portal (macOS)
 App that shows live views, videos, and still images in a series of windows. Each input is treated as a background for a given portal window at the physical location of the portal window itself. The source image/video/live view is not shown directly.
 
-https://github.com/sjrankin/Portfolio/blob/main/Images/PortalWithVideo.mp4
+https://github.com/user-attachments/assets/292d53b2-6bd0-40c1-8a97-e65e2c19f201
 
 [Link to Portal Repo](https://github.com/sjrankin/Portal)
