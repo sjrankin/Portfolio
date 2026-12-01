@@ -20,6 +20,7 @@ A collection of the code I've written from 2018 to the present. Most of it targe
 | [SpectrumAnalyzer](https://github.com/sjrankin/SpectrumAnalyzer) | macOS, iOS | Swift |
 | [Solar System Simulator + LLM](https://github.com/sjrankin/SolarSystem) | macOS, iOS, Windows, Android | Godot |
 | [Portal](https://github.com/sjrankin/Portal) | macOS | Swift |
+| [Squishy](https://github.com/sjrankin/Squishy) | macOS | Swift |
 
 ## Projects
 
@@ -126,3 +127,10 @@ App that shows live views, videos, and still images in a series of windows. Each
 https://github.com/user-attachments/assets/c503cd58-8d8b-4428-911e-f60340b5c668
 
 [Link to Portal Repo](https://github.com/sjrankin/Portal)
+
+### Squishy (macOS)
+This app loads audio files and allows the user to change its duration or pitch by changing the size of the window. This is more of a whimsical project than a production-worthy project, but it was quite enjoyable.
+
+https://github.com/user-attachments/assets/f66dbfbf-de75-4b4c-a61d-3727833d746c
+
+[Link to Squishy Repo](https://github.com/sjrankin/Squishy)
