@@ -131,6 +131,8 @@ https://github.com/user-attachments/assets/c503cd58-8d8b-4428-911e-f60340b5c668
 ### Squishy (macOS)
 This app loads audio files and allows the user to change its duration or pitch by changing the size of the window. This is more of a whimsical project than a production-worthy project, but it was quite enjoyable.
 
+The video here has sound demonstrating the concepts. Be sure to enable sound to get the full effect. The sound file is a public domain recording created by a US government employee during the course of his work.
+
 https://github.com/user-attachments/assets/f66dbfbf-de75-4b4c-a61d-3727833d746c
 
 [Link to Squishy Repo](https://github.com/sjrankin/Squishy)
