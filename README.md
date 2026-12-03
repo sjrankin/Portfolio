@@ -133,6 +133,6 @@ This app loads audio files and allows the user to change its duration or pitch b
 
 The video here has sound demonstrating the concepts. Be sure to enable sound to get the full effect. The sound file is a public domain recording created by a US government employee during the course of his work.
 
-https://github.com/user-attachments/assets/f66dbfbf-de75-4b4c-a61d-3727833d746c
+https://github.com/user-attachments/assets/28b04b0d-e845-48d2-8ad6-70d67350bf5f
 
 [Link to Squishy Repo](https://github.com/sjrankin/Squishy)
