@@ -21,6 +21,7 @@ A collection of the code I've written from 2018 to the present. Most of it targe
 | [SpectrumAnalyzer](https://github.com/sjrankin/SpectrumAnalyzer) | macOS, iOS | Swift |
 | [Solar System Simulator + LLM](https://github.com/sjrankin/SolarSystem) | macOS, iOS, Windows, Android | Godot |
 | [Portal](https://github.com/sjrankin/Portal) | macOS | Swift |
+| [Squishy](https://github.com/sjrankin/Squishy) | macOS | Swift |
 
 ## Projects
 
@@ -124,9 +125,20 @@ https://github.com/user-attachments/assets/75bf1530-23fd-40b9-bce0-9af427b39276
 
 [Link to Solar System Simulator repo](https://github.com/sjrankin/SolarSystem)
 
+See also [StarFlight](https://github.com/sjrankin/StarFlight)
+
 ### Portal (macOS)
 App that shows live views, videos, and still images in a series of windows. Each input is treated as a background for a given portal window at the physical location of the portal window itself. The source image/video/live view is not shown directly.
 
-https://github.com/user-attachments/assets/292d53b2-6bd0-40c1-8a97-e65e2c19f201
+https://github.com/user-attachments/assets/c503cd58-8d8b-4428-911e-f60340b5c668
 
 [Link to Portal Repo](https://github.com/sjrankin/Portal)
+
+### Squishy (macOS)
+This app loads audio files and allows the user to change its duration or pitch by changing the size of the window. This is more of a whimsical project than a production-worthy project, but it was quite enjoyable.
+
+The video here has sound demonstrating the concepts. Be sure to enable sound to get the full effect. The sound file is a public domain recording created by a US government employee during the course of his work.
+
+https://github.com/user-attachments/assets/28b04b0d-e845-48d2-8ad6-70d67350bf5f
+
+[Link to Squishy Repo](https://github.com/sjrankin/Squishy)
