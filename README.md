@@ -10,6 +10,7 @@ A collection of the code I've written from 2018 to the present. Most of it targe
 |---|---|---|
 | [FilterView](https://github.com/sjrankin/FilterView) | macOS, iOS | Swift |
 | [BoardTestG](https://github.com/sjrankin/BoardTestG) | macOS, iOS, Windows, Android | Godot |
+| [Match3-Metal](https://github.com/sjrankin/Match3-Metal) | macOS, iOS | Swift, Metal |
 | [HUDViewWatch](https://github.com/sjrankin/HUDViewWatch) | iOS, watchOS, macOS | Swift |
 | [ColorManager](https://github.com/sjrankin/ColorManager2) | macOS (iOS-capable) | Swift |
 | [Flatland](https://github.com/sjrankin/FlatlandView) | macOS (iOS version available) | Swift, SceneKit, AppKit |
@@ -38,6 +39,9 @@ A Match-3 game built in Godot with a cubic board. It is cross-platform and perfo
 BoardTestG running in attract mode with a discontinuous 2D board.
 
 <img src="Images/BoardTestGDiscontinuous.gif" alt="Animation of HUDView running.">
+
+
+Additionally, I ported BoardTestG from Godot to Swift/Metal. This project, called [Match3-Metal](https://github.com/sjrankin/Match3-Metal), is functionally and visually mostly identical to BoardTestG.
 
 ### HUDViewWatch (iOS, watchOS, macOS)
 This app on iPhones shows a live view with points of interest overlayed the camera view. The points of interest remain in place relative to the user as the phone is moved around. A watchOS companion app displays the same information (without the live view) on a radar plot. A companion macOS program is part of the project that mirrors the iPhone's orientation and location and points of interest.
