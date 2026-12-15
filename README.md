@@ -1,6 +1,6 @@
 # Portfolio
 
-**Stuart Rankin** · Updated November 2026
+**Stuart Rankin** · Updated December 2026
 
 ## Summary
 
