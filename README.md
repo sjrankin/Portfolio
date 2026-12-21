@@ -6,23 +6,23 @@
 
 A collection of the code I've written from 2018 to the present. Most of it targets macOS and iOS and is written in Swift, with UIKit, AppKit, and SwiftUI for the interfaces.
 
-| Project | Platforms | Stack |
-|---|---|---|
-| [FilterView](https://github.com/sjrankin/FilterView) | macOS, iOS | Swift |
-| [BoardTestG](https://github.com/sjrankin/BoardTestG) | macOS, iOS, Windows, Android | Godot |
-| [Match3-Metal](https://github.com/sjrankin/Match3-Metal) | macOS, iOS | Swift, Metal |
-| [HUDViewWatch](https://github.com/sjrankin/HUDViewWatch) | iOS, watchOS, macOS | Swift |
-| [ColorManager](https://github.com/sjrankin/ColorManager2) | macOS (iOS-capable) | Swift |
-| [Flatland](https://github.com/sjrankin/FlatlandView) | macOS (iOS version available) | Swift, SceneKit, AppKit |
-| [FlatlandU](https://https://github.com/sjrankin/FlatlandU) | macOS, iOS, Windows, Android | Godot |
-| [DeskBlockCam](https://github.com/sjrankin/DeskBlockCam) | macOS | Swift, SceneKit |
-| [BumpCamG](https://github.com/sjrankin/BumpCamG) | macOS, iOS, Windows, Android | Godot |
-| [DeskImageFinder](https://github.com/sjrankin/DeskImageFinder) | macOS | Swift |
-| [SpectrumAnalyzer](https://github.com/sjrankin/SpectrumAnalyzer) | macOS, iOS | Swift |
-| [Solar System Simulator + LLM](https://github.com/sjrankin/SolarSystem) | macOS, iOS, Windows, Android | Godot |
-| [Portal](https://github.com/sjrankin/Portal) | macOS | Swift |
-| [Squishy](https://github.com/sjrankin/Squishy) | macOS | Swift |
-| [MacThermal](https://github.com/sjrankin/MacThermal) | macOS | Swift |
+| Project | Platforms | Stack | Summary |
+|---|---|---|---|
+| [FilterView](https://github.com/sjrankin/FilterView) | macOS, iOS | Swift | [Summary](#filterview-macos-ios) |
+| [BoardTestG](https://github.com/sjrankin/BoardTestG) | macOS, iOS, Windows, Android | Godot | [Summary](#boardtestg-macos-ios-android-windows) |
+| [Match3-Metal](https://github.com/sjrankin/Match3-Metal) | macOS, iOS | Swift, Metal | [Summary](#match3-metal-macos-ios) |
+| [HUDViewWatch](https://github.com/sjrankin/HUDViewWatch) | iOS, watchOS, macOS | Swift | [Summary](#hudviewwatch-ios-watchos-macos) |
+| [ColorManager](https://github.com/sjrankin/ColorManager2) | macOS (iOS-capable) | Swift | [Summary](#colormanager-macos) |
+| [Flatland](https://github.com/sjrankin/FlatlandView) | macOS (iOS version available) | Swift, SceneKit, AppKit | [Flatland](#flatland-macos) |
+| [FlatlandU](https://https://github.com/sjrankin/FlatlandU) | macOS, iOS, Windows, Android | Godot | [Summary](#flatland-universal) |
+| [DeskBlockCam](https://github.com/sjrankin/DeskBlockCam) | macOS | Swift, SceneKit | [Summary](#deskblockcam-macos) |
+| [BumpCamG](https://github.com/sjrankin/BumpCamG) | macOS, iOS, Windows, Android | Godot | [Summary](#bumpcamg) |
+| [DeskImageFinder](https://github.com/sjrankin/DeskImageFinder) | macOS | Swift | [Summary](#desk-image-finder-macos) |
+| [SpectrumAnalyzer](https://github.com/sjrankin/SpectrumAnalyzer) | macOS, iOS | Swift | [Summary](#spectrumanalyzer) |
+| [Solar System Simulator + LLM](https://github.com/sjrankin/SolarSystem) | macOS, iOS, Windows, Android | Godot | [Summary](#solar-system-simulator-macos) |
+| [Portal](https://github.com/sjrankin/Portal) | macOS | Swift | [Summary](#portal-macos) |
+| [Squishy](https://github.com/sjrankin/Squishy) | macOS | Swift | [Summary](#squishy-macos) |
+| [MacThermal](https://github.com/sjrankin/MacThermal) | macOS | Swift | [Summary](#macthermal-macos) |
 
 ## Projects
 
@@ -46,6 +46,13 @@ BoardTestG running in attract mode with a discontinuous 2D board.
 
 
 Additionally, I ported BoardTestG from Godot to Swift/Metal. This project, called [Match3-Metal](https://github.com/sjrankin/Match3-Metal), is functionally and visually mostly identical to BoardTestG.
+
+---
+
+### Match3-Metal (macOS, iOS)
+Same game as [BoardTestG](#boardtestg-macos-ios-android-windows) but implemented in only Swift with Metal as the rendering infrastructure. This removes portability to non-Apple platforms but gives more control.
+
+[LInk to Match3-Metal repo](https://github.com/sjrankin/Match3-Metal) 
 
 ---
 
