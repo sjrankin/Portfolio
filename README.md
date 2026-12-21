@@ -33,6 +33,8 @@ A macOS app, with some iOS functionality, that runs filters on images. It also h
 
 <img src="Images/FilterView+BoardTestG.gif" alt="Animation of FilterView streaming a video image of BoardTestG." width="600">
 
+---
+
 ### BoardTestG (macOS, iOS, Android, Windows)
 A Match-3 game built in Godot with a cubic board. It is cross-platform and performs well on all modern devices.
 
@@ -44,6 +46,8 @@ BoardTestG running in attract mode with a discontinuous 2D board.
 
 
 Additionally, I ported BoardTestG from Godot to Swift/Metal. This project, called [Match3-Metal](https://github.com/sjrankin/Match3-Metal), is functionally and visually mostly identical to BoardTestG.
+
+---
 
 ### HUDViewWatch (iOS, watchOS, macOS)
 This app on iPhones shows a live view with points of interest overlayed the camera view. The points of interest remain in place relative to the user as the phone is moved around. A watchOS companion app displays the same information (without the live view) on a radar plot. A companion macOS program is part of the project that mirrors the iPhone's orientation and location and points of interest.
@@ -67,6 +71,8 @@ View of theColor manager showing various colors.\
 
 [Link to ColorManager repo](https://github.com/sjrankin/ColorManager2)
 
+---
+
 ### Flatland (macOS)
 A three-dimensional view of the Earth, with some two-dimensional views, that shows earthquakes in real time. The display and UI are mostly SceneKit, with AppKit for some UI elements. It targets macOS, and I also have an iOS version. I used Claude to port it to RealityKit, but RealityKit lacked functionality that SceneKit provides and I ran into issues such as shadows and lighting availability. Given my recent experience with BoardTestG, I am planning on porting Flatland to Godot.
 
@@ -75,6 +81,8 @@ Flatland running on a Mac showing earthquakes current when the video was created
 <img src="Images/FlatlandView.gif" alt="Animation of Flatland running.">
 
 [Link to Flatland repo](https://github.com/sjrankin/FlatlandView)
+
+---
 
 #### Flatland Universal
 This is a port of Flatland (see above) to Godot via Claude. Claude enables straightforward cross-compilation to other platforms, which was one of the goals of Flatland Universal (project name FlatlandU).
@@ -89,6 +97,8 @@ Flatland Universal in an alternate attract mode:
 
 [Link to FlatlandU repo](https://https://github.com/sjrankin/FlatlandU)
 
+---
+
 ### DeskBlockCam (macOS)
 A macOS app that converts live camera views into three-dimensional images using SceneKit.
 
@@ -98,12 +108,16 @@ DeskBlockCam running with a live view.
 
 [Link to DeskBlockCam repo](https://github.com/sjrankin/DeskBlockCam)
 
+---
+
 #### BumpCamG
 I ported DeskBlockCam to Godot. The first pass has most of the same features but a different UI. I added a few new features as well.
 
 <img src="Images/BumpCamGImageRotation.gif" alt="Animation of BumpCamG running.">
 
 [Link to BumpCamG repo](https://github.com/sjrankin/BumpCamG)
+
+---
 
 ### Desk Image Finder (macOS)
 App that runs on Macs that searches for similar images. Answers the question: Do I already have this image somewhere? Arranges images in order of similarity.
@@ -112,12 +126,16 @@ App that runs on Macs that searches for similar images. Answers the question: Do
 
 [Link to DeskImageFinder repo](https://github.com/sjrankin/DeskImageFinder)
 
+---
+
 ### SpectrumAnalyzer
 A quick app to apply a sound spectrum to a histogram of an app. The results were interesting but not what I was looking for.
 
 <img src="Images/MusicSpectrumOnImage.gif" alt="Sound spectrum applied to an image via a histogram." width="500">
 
 [Link to SpectrumAnalyzer repo](https://github.com/sjrankin/SpectrumAnalyzer)
+
+---
 
 ### Solar System Simulator (macOS)
 Simulation of the Earth's solar system written in Godot. I used Claude for the coding. I also installed a local LLM on my computer and use it directly from the simulator to create flights within the solar system.
@@ -128,12 +146,16 @@ https://github.com/user-attachments/assets/75bf1530-23fd-40b9-bce0-9af427b39276
 
 See also [StarFlight](https://github.com/sjrankin/StarFlight)
 
+---
+
 ### Portal (macOS)
 App that shows live views, videos, and still images in a series of windows. Each input is treated as a background for a given portal window at the physical location of the portal window itself. The source image/video/live view is not shown directly.
 
 https://github.com/user-attachments/assets/c503cd58-8d8b-4428-911e-f60340b5c668
 
 [Link to Portal Repo](https://github.com/sjrankin/Portal)
+
+---
 
 ### Squishy (macOS)
 This app loads audio files and allows the user to change its duration or pitch by changing the size of the window. This is more of a whimsical project than a production-worthy project, but it was quite enjoyable.
@@ -143,6 +165,8 @@ The video here has sound demonstrating the concepts. Be sure to enable sound to 
 https://github.com/user-attachments/assets/28b04b0d-e845-48d2-8ad6-70d67350bf5f
 
 [Link to Squishy Repo](https://github.com/sjrankin/Squishy)
+
+---
 
 ### MacThermal (macOS)
 App to track the temperature of a Mac computer real-time, both spot values and a graph of temperatures over time. This is used to get second-order indicators for processor/GPU usage.
