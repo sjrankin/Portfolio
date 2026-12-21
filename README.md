@@ -147,7 +147,7 @@ https://github.com/user-attachments/assets/28b04b0d-e845-48d2-8ad6-70d67350bf5f
 ### MacThermal (macOS)
 App to track the temperature of a Mac computer real-time, both spot values and a graph of temperatures over time. This is used to get second-order indicators for processor/GPU usage.
 
-Video of MacThermal running alongside Match3-Metal.
+Video of MacThermal running alongside [Match3-Metal](https://github.com/sjrankin/Match3-Metal).
 
 https://github.com/user-attachments/assets/a41830a2-5e3d-4e69-8936-cfbd942659e3
 
