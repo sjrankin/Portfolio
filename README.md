@@ -22,6 +22,7 @@ A collection of the code I've written from 2018 to the present. Most of it targe
 | [Solar System Simulator + LLM](https://github.com/sjrankin/SolarSystem) | macOS, iOS, Windows, Android | Godot |
 | [Portal](https://github.com/sjrankin/Portal) | macOS | Swift |
 | [Squishy](https://github.com/sjrankin/Squishy) | macOS | Swift |
+| [MacThermal](https://github.com/sjrankin/MacThermal) | macOS | Swift |
 
 ## Projects
 
@@ -142,3 +143,12 @@ The video here has sound demonstrating the concepts. Be sure to enable sound to 
 https://github.com/user-attachments/assets/28b04b0d-e845-48d2-8ad6-70d67350bf5f
 
 [Link to Squishy Repo](https://github.com/sjrankin/Squishy)
+
+### MacThermal (macOS)
+App to track the temperature of a Mac computer real-time, both spot values and a graph of temperatures over time. This is used to get second-order indicators for processor/GPU usage.
+
+Video of MacThermal running alongside Match3-Metal.
+
+https://github.com/user-attachments/assets/a41830a2-5e3d-4e69-8936-cfbd942659e3
+
+[Link to MacThermal Repo](https://github.com/sjrankin/MacThermal)
