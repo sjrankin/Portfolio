@@ -23,7 +23,7 @@ A collection of the code I've written from 2018 to the present. Most of it targe
 | [Portal](https://github.com/sjrankin/Portal) | macOS | Swift | [Summary](#portal-macos) |
 | [Squishy](https://github.com/sjrankin/Squishy) | macOS | Swift | [Summary](#squishy-macos) |
 | [MacThermal](https://github.com/sjrankin/MacThermal) | macOS | Swift | [Summary](#macthermal-macos) |
-| [WatchChat](https://github.com/sjrankin/WatchChat) | watchOS, iOS | Swift | [Summary](#watch-watchos-ios) |
+| [WatchChat](https://github.com/sjrankin/WatchChat) | watchOS, iOS | Swift | [Summary](#watchchat-watchos-ios) |
 
 ## Projects
 
