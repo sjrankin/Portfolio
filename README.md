@@ -190,4 +190,6 @@ https://github.com/user-attachments/assets/a41830a2-5e3d-4e69-8936-cfbd942659e3
 ### WatchChat (watchOS, iOS)
 Small app to build my knowledge of creating apps for watchOS as well as communication between a companion iOS app and the Watch app itself. The Watch app receives text messages from the iOS companion app and can send messages to the companion app. The companion app offers reciprocal functionality.
 
+<img src="Images/WatchChat.png" alt="View of a Watch running WatchChat (via the DeviceHub)." width="256">
+
 [Link to WatchChat Repo](https://github.com/sjrankin/WatchChat)
