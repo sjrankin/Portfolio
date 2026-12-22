@@ -23,6 +23,7 @@ A collection of the code I've written from 2018 to the present. Most of it targe
 | [Portal](https://github.com/sjrankin/Portal) | macOS | Swift | [Summary](#portal-macos) |
 | [Squishy](https://github.com/sjrankin/Squishy) | macOS | Swift | [Summary](#squishy-macos) |
 | [MacThermal](https://github.com/sjrankin/MacThermal) | macOS | Swift | [Summary](#macthermal-macos) |
+| [WatchChat](https://github.com/sjrankin/WatchChat) | watchOS, iOS | Swift | [Summary](#watchchat) |
 
 ## Projects
 
@@ -183,3 +184,10 @@ Video of MacThermal running alongside [Match3-Metal](https://github.com/sjrankin
 https://github.com/user-attachments/assets/a41830a2-5e3d-4e69-8936-cfbd942659e3
 
 [Link to MacThermal Repo](https://github.com/sjrankin/MacThermal)
+
+---
+
+### WatchChat (watchOS, iOS)
+Small app to build my knowledge of creating apps for watchOS as well as communication between a companion iOS app and the Watch app itself. The Watch app receives text messages from the iOS companion app and can send messages to the companion app. The companion app offers reciprocal functionality.
+
+[Link to WatchChat Repo](https://github.com/sjrankin/WatchChat)
