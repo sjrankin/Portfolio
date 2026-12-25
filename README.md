@@ -24,6 +24,7 @@ A collection of the code I've written from 2018 to the present. Most of it targe
 | [Squishy](https://github.com/sjrankin/Squishy) | macOS | Swift | [Summary](#squishy-macos) |
 | [MacThermal](https://github.com/sjrankin/MacThermal) | macOS | Swift | [Summary](#macthermal-macos) |
 | [WatchChat](https://github.com/sjrankin/WatchChat) | watchOS, iOS | Swift | [Summary](#watchchat-watchos-ios) |
+| [Spherical](https://github.com/sjrankin/Spherical) | iOS, macOS | Swift | [Summary]() |
 
 ## Projects
 
@@ -193,3 +194,12 @@ Small app to build my knowledge of creating apps for watchOS as well as communic
 <img src="Images/WatchChat.png" alt="View of a Watch running WatchChat (via the DeviceHub)." width="256">
 
 [Link to WatchChat Repo](https://github.com/sjrankin/WatchChat)
+
+---
+
+### Spherical (iOS, macOS)
+iOS app and a companion macOS app to create 360° spherical images from a phone. The app on the phone can display the images but the desktop app is better suited for that. 360° images can be displayed flat, on the outside of a sphere, or on the inside of a sphere.
+
+
+
+[Link to Spherical Repo](https://github.com/sjrankin/Spherical)
