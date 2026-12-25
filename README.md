@@ -200,6 +200,8 @@ Small app to build my knowledge of creating apps for watchOS as well as communic
 ### Spherical (iOS, macOS)
 iOS app and a companion macOS app to create 360° spherical images from a phone. The app on the phone can display the images but the desktop app is better suited for that. 360° images can be displayed flat, on the outside of a sphere, or on the inside of a sphere.
 
-
+Uploading Spherical.mp4…
 
 [Link to Spherical Repo](https://github.com/sjrankin/Spherical)
+
+Note the repo has three separate projects in it - one for iOS, one for macOS, and a Swift Package with common code.
