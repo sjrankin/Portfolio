@@ -4,7 +4,7 @@
 
 ## Summary
 
-A collection of the code I've written from 2018 to the present. Most of it targets macOS and iOS and is written in Swift, with UIKit, AppKit, and SwiftUI for the interfaces.
+Some of the code I've written from 2018 to the present. Most of it targets macOS and iOS and is written in Swift, with UIKit, AppKit, and SwiftUI for the interfaces.
 
 | Project | Platforms | Stack | Summary |
 |---|---|---|---|
