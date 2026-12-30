@@ -17,6 +17,7 @@ Some of the code I've written from 2018 to the present. Most of it targets macOS
 | [FlatlandU](https://https://github.com/sjrankin/FlatlandU) | macOS, iOS, Windows, Android | Godot | [Summary](#flatland-universal) |
 | [DeskBlockCam](https://github.com/sjrankin/DeskBlockCam) | macOS | Swift, SceneKit | [Summary](#deskblockcam-macos) |
 | [BumpCamG](https://github.com/sjrankin/BumpCamG) | macOS, iOS, Windows, Android | Godot | [Summary](#bumpcamg) |
+| [BumpCamM](https://github.com/sjrankin/BumpCamM) | macOS, iOS | Swift, Metal | [Summary](#bumpcamm) |
 | [DeskImageFinder](https://github.com/sjrankin/DeskImageFinder) | macOS | Swift | [Summary](#desk-image-finder-macos) |
 | [SpectrumAnalyzer](https://github.com/sjrankin/SpectrumAnalyzer) | macOS, iOS | Swift | [Summary](#spectrumanalyzer) |
 | [Solar System Simulator + LLM](https://github.com/sjrankin/SolarSystem) | macOS, iOS, Windows, Android | Godot | [Summary](#solar-system-simulator-macos) |
@@ -122,11 +123,24 @@ DeskBlockCam running with a live view.
 ---
 
 #### BumpCamG
-I ported DeskBlockCam to Godot. The first pass has most of the same features but a different UI. I added a few new features as well.
+I ported DeskBlockCam to Godot. The first pass has most of the same features but a different UI. I added a few new features as well. See also [BumpCamM](https://github.com/sjrankin/BumpCamM).
+
+Short animation of BumpCamG running.
 
 <img src="Images/BumpCamGImageRotation.gif" alt="Animation of BumpCamG running.">
 
 [Link to BumpCamG repo](https://github.com/sjrankin/BumpCamG)
+
+---
+
+#### BumpCamM
+Port of BumpCamG to Swift/Metal (this is a port of a port). BumpCamM has a superset of functionality over [BumpCamG](https://github.com/sjrankin/BumpCamG) and a better user interface but loses portability to non-Apple operating systems.
+
+Video of BumpCamM running with an old black and white video.
+
+https://github.com/user-attachments/assets/2de5febb-636d-4da8-9b10-c33c4f02a31e
+
+[Link to BumpCamM repo](https://github.com/sjrankin/BumpCamM)
 
 ---
 
