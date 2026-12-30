@@ -8,7 +8,7 @@ A collection of the code I've written from 2018 to the present. Most of it targe
 
 | Project | Platforms | Stack | Summary |
 |---|---|---|---|
-| [FilterView](https://github.com/sjrankin/FilterView) | macOS, iOS | Swift | [Summary](#filterview-macos-ios) |
+| [FilterView](https://github.com/sjrankin/FilterView) | macOS, iOS | Swift, Metal, OpenCV | [Summary](#filterview-macos-ios) |
 | [BoardTestG](https://github.com/sjrankin/BoardTestG) | macOS, iOS, Windows, Android | Godot | [Summary](#boardtestg-macos-ios-android-windows) |
 | [Match3-Metal](https://github.com/sjrankin/Match3-Metal) | macOS, iOS | Swift, Metal | [Summary](#match3-metal-macos-ios) |
 | [HUDViewWatch](https://github.com/sjrankin/HUDViewWatch) | iOS, watchOS, macOS | Swift | [Summary](#hudviewwatch-ios-watchos-macos) |
@@ -24,8 +24,9 @@ A collection of the code I've written from 2018 to the present. Most of it targe
 | [Squishy](https://github.com/sjrankin/Squishy) | macOS | Swift | [Summary](#squishy-macos) |
 | [MacThermal](https://github.com/sjrankin/MacThermal) | macOS | Swift | [Summary](#macthermal-macos) |
 | [WatchChat](https://github.com/sjrankin/WatchChat) | watchOS, iOS | Swift | [Summary](#watchchat-watchos-ios) |
-| [Spherical](https://github.com/sjrankin/Spherical) | iOS, macOS | Swift | [Summary](#spherical-ios-macos) |
+| [Spherical](https://github.com/sjrankin/Spherical) | iOS, macOS | Swift, Metal | [Summary](#spherical-ios-macos) |
 | [WordTime](https://github.com/sjrankin/WordTime) | watchOS | Swift | [Summary](#wordtime-watchos) |
+| [StarFlight](https://github.com/sjrankin/StarFlight) | macOS, iOS, Windows, Android | Godot | [Summary](#starflight-ios-macos-windows-android) |
 
 ## Projects
 
@@ -215,3 +216,13 @@ watchOS app that displays the time as words. Has two word modes and one graphica
 https://github.com/user-attachments/assets/18a55ae7-d253-4d9f-b3e7-f987c06371ce
 
 [Link to WordTime Repo](https://github.com/sjrankin/WordTime)
+
+___
+
+### StarFlight (iOS, macOS, Windows, Android)
+
+App that plots the nearest ~100,000 stars closest to the sun and allows you to fly among them. Also displays constellations, which distort as you move to different places. Based on an old Google experiment (the idea only - no Google code or data was used).
+
+https://github.com/user-attachments/assets/dc5f5f9d-190e-48eb-bc23-ad50056fa759
+
+[Link to StarFlight Repo](https://github.com/sjrankin/StarFlight)
