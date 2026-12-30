@@ -24,7 +24,8 @@ A collection of the code I've written from 2018 to the present. Most of it targe
 | [Squishy](https://github.com/sjrankin/Squishy) | macOS | Swift | [Summary](#squishy-macos) |
 | [MacThermal](https://github.com/sjrankin/MacThermal) | macOS | Swift | [Summary](#macthermal-macos) |
 | [WatchChat](https://github.com/sjrankin/WatchChat) | watchOS, iOS | Swift | [Summary](#watchchat-watchos-ios) |
-| [Spherical](https://github.com/sjrankin/Spherical) | iOS, macOS | Swift | [Summary]() |
+| [Spherical](https://github.com/sjrankin/Spherical) | iOS, macOS | Swift | [Summary](#spherical-ios-macos) |
+| [WordTime](https://github.com/sjrankin/WordTime) | watchOS | Swift | [Summary](#wordtime-watchos) |
 
 ## Projects
 
@@ -205,3 +206,12 @@ https://github.com/user-attachments/assets/a573656c-3ca5-4a52-9f42-d4d8dfe1723f
 [Link to Spherical Repo](https://github.com/sjrankin/Spherical)
 
 Note the repo has three separate projects in it - one for iOS, one for macOS, and a Swift Package with common code.
+
+---
+
+### WordTime (watchOS)
+watchOS app that displays the time as words. Has two word modes and one graphical mode.
+
+https://github.com/user-attachments/assets/18a55ae7-d253-4d9f-b3e7-f987c06371ce
+
+[Link to WordTime Repo](https://github.com/sjrankin/WordTime)
