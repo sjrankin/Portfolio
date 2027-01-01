@@ -174,6 +174,16 @@ See also [StarFlight](https://github.com/sjrankin/StarFlight)
 
 ---
 
+### StarFlight (iOS, macOS, Windows, Android)
+
+App that plots the nearest ~100,000 stars closest to the sun and allows you to fly among them. Also displays constellations, which distort as you move to different places. Based on an old Google experiment (the idea only - no Google code or data was used).
+
+https://github.com/user-attachments/assets/dc5f5f9d-190e-48eb-bc23-ad50056fa759
+
+[Link to StarFlight Repo](https://github.com/sjrankin/StarFlight)
+
+---
+
 ### Portal (macOS)
 App that shows live views, videos, and still images in a series of windows. Each input is treated as a background for a given portal window at the physical location of the portal window itself. The source image/video/live view is not shown directly.
 
@@ -234,15 +244,6 @@ https://github.com/user-attachments/assets/18a55ae7-d253-4d9f-b3e7-f987c06371ce
 
 ___
 
-### StarFlight (iOS, macOS, Windows, Android)
-
-App that plots the nearest ~100,000 stars closest to the sun and allows you to fly among them. Also displays constellations, which distort as you move to different places. Based on an old Google experiment (the idea only - no Google code or data was used).
-
-https://github.com/user-attachments/assets/dc5f5f9d-190e-48eb-bc23-ad50056fa759
-
-[Link to StarFlight Repo](https://github.com/sjrankin/StarFlight)
-
----
 
 ### Celebrate
 
