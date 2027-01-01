@@ -28,6 +28,7 @@ Some of the code I've written from 2018 to the present. Most of it targets macOS
 | [Spherical](https://github.com/sjrankin/Spherical) | iOS, macOS | Swift, Metal | [Summary](#spherical-ios-macos) |
 | [WordTime](https://github.com/sjrankin/WordTime) | watchOS | Swift | [Summary](#wordtime-watchos) |
 | [StarFlight](https://github.com/sjrankin/StarFlight) | macOS, iOS, Windows, Android | Godot | [Summary](#starflight-ios-macos-windows-android) |
+| [Celebrate](https://github.com/sjrankin/Celebrate) | iOS, macOS | Swift, Metal | [Summary](#celebrate) |
 
 ## Projects
 
@@ -240,3 +241,13 @@ App that plots the nearest ~100,000 stars closest to the sun and allows you to f
 https://github.com/user-attachments/assets/dc5f5f9d-190e-48eb-bc23-ad50056fa759
 
 [Link to StarFlight Repo](https://github.com/sjrankin/StarFlight)
+
+---
+
+### Celebrate
+
+An app that displays various holiday and seasonal scenes (in addition to celebratory scenes) and displays fireworks overhead. 
+
+https://github.com/user-attachments/assets/fb79b240-a621-483f-b4c4-2036fe273ffd
+
+[Link to Celebrate repo](https://github.com/sjrankin/Celebrate)
